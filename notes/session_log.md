@@ -1,48 +1,66 @@
 # Session Log
 
-## Session Template
+## Session ID
+Session 1
 
-### Session ID
+## Date
+TODO: insert date
 
-### Date / time
+## Duration
+TODO: insert approximate duration
 
-### Goal
+## Participants
+- Jose Pineda
 
-### Target app
-- [ ] Sennheiser
-- [ ] Philips
-- [ ] Xiaomi fallback
+## Main objective
+Freeze the project scope, validate the targets, define the repository discipline, and prepare the project for the first technical setup session.
 
-### Environment
-- [ ] Emulator
-- [ ] Poco F1 (no root)
-- [ ] Poco F1 (rooted)
+## Target status
+- Main target: **Sennheiser Smart Control Plus**
+- Secondary target: **Philips Headphones**
+- Fallback target: **Xiaomi Earbuds**
 
-### Tools used
+## Decisions expected in this session
+- confirm the final project framing
+- confirm the scope split (core / advanced / bonus)
+- confirm research questions
+- confirm success criteria
+- confirm ethics and constraints
+- confirm repository structure and file discipline
 
-### Tests executed
-- 
-- 
-- 
+## What was done
+- [ ] scope documents created or updated
+- [ ] research questions reviewed
+- [ ] success criteria reviewed
+- [ ] ethics and constraints reviewed
+- [ ] repository structure reviewed
+- [ ] first session checklist reviewed
 
-### Observations
-- 
-- 
-- 
+## Notes
+- TODO: add concrete notes from the session
 
-### Evidence collected
-- 
-- 
-- 
+## Open points after Session 1
+- TODO: exact APK versions
+- TODO: exact Philips device model
+- TODO: confirm when APK acquisition starts
+- TODO: confirm whether Session 2 includes emulator setup only or also tool verification
 
-### Findings / near-findings
-- 
-- 
+## Risks identified
+- Risk of scope expansion toward Bluetooth/radio topics outside the core course framing
+- Risk of wasting time on advanced instrumentation before baseline assessment
+- Risk of weak evidence management if naming convention is not enforced early
 
-### Limitations / blockers
-- 
-- 
+## Outcome assessment
+### What is now fixed
+- TODO
 
-### Next steps
-- 
-- 
+### What remains open but controlled
+- TODO
+
+### Readiness for Session 2
+- [ ] ready
+- [ ] partially ready
+- [ ] not ready
+
+## Next planned session
+Session 2 — toolchain verification, environment readiness, and repository operational setup.

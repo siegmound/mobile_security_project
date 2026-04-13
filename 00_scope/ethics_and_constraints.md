@@ -1,21 +1,28 @@
 # Ethics and Constraints
 
-## Testing boundaries
-- Test only on owned or explicitly authorized accounts, phones, and audio devices.
-- Do not attack external infrastructure beyond passive observation and safe, course-appropriate request manipulation.
-- Do not attempt destructive firmware tampering.
-- Do not claim vulnerabilities without sufficient evidence.
+## Ethical boundaries
+The project will be conducted under the following constraints:
+- testing only on devices, accounts, apps, and peripherals under personal control or explicit authorization
+- no aggressive actions against third-party infrastructure
+- no disruption of services for other users
+- no claims of exploitation without evidence
+- no unsafe or destructive firmware actions
 
-## Escalation policy
-1. Emulator first
-2. Real device without root
-3. Root only if necessary and justified
-4. Advanced instrumentation only after baseline analysis is stable
+## Operational constraints
+- Main platform: Android only
+- Main test environment: Kali VM + Android Emulator + Poco F1
+- Root access on the Poco F1 will be used only if justified by clear assessment needs
+- Bluetooth-related testing is limited by available physical devices
+- Philips remains the intended comparative target; Xiaomi Earbuds is the fallback option if Philips becomes unavailable or impractical
 
-## Documentation rule
-Every meaningful test must produce at least one of the following:
-- a clarified baseline,
-- a saved evidence artifact,
-- an updated matrix,
-- a supported finding or near-finding,
-- a documented limitation.
+## Reporting constraints
+- Findings must be evidence-based
+- Severity must not be inflated
+- Inconclusive results must be labeled as such
+- Limitations must be explicitly documented
+
+## Session 1 confirmations
+- [ ] The project remains within the course definition of a mobile app security report
+- [ ] The project will not expand into a hardware-only or RF-only topic
+- [ ] The testing plan respects legal and ethical limits
+- [ ] Rooting the Poco F1 is not assumed by default and will be justified only if necessary
